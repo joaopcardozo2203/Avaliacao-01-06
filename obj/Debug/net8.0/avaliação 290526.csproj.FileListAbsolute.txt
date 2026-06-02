@@ -1,0 +1,14 @@
+C:\Users\447883624\Documents\avaliação 290526\bin\Debug\net8.0\avaliação 290526.exe
+C:\Users\447883624\Documents\avaliação 290526\bin\Debug\net8.0\avaliação 290526.deps.json
+C:\Users\447883624\Documents\avaliação 290526\bin\Debug\net8.0\avaliação 290526.runtimeconfig.json
+C:\Users\447883624\Documents\avaliação 290526\bin\Debug\net8.0\avaliação 290526.dll
+C:\Users\447883624\Documents\avaliação 290526\bin\Debug\net8.0\avaliação 290526.pdb
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.AssemblyInfoInputs.cache
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.AssemblyInfo.cs
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.csproj.CoreCompileInputs.cache
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.dll
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\refint\avaliação 290526.dll
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.pdb
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\avaliação 290526.genruntimeconfig.cache
+C:\Users\447883624\Documents\avaliação 290526\obj\Debug\net8.0\ref\avaliação 290526.dll
